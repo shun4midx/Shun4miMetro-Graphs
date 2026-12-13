@@ -6,6 +6,7 @@ Code to find specific graph properties of different metro maps Shun cares about.
 
 <details>
   <summary><b>"How useful is this?"</b></summary>
+    <br>
     I will let this part of my GitHub bio speak for itself:
     <br>
     <br>
