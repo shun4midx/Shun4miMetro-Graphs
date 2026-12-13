@@ -31,7 +31,7 @@ Code to find specific graph properties of different metro maps Shun cares about.
     Above all, Shun4miMetro is an answer to the question: Can graph properties help characterize some intuitive reasons why Shun loves the MRT and dislikes the MTR?
   </p>
 </details>
-<br>
+
 In this project, "MTR" represents Hong Kong's MTR, "MRT" represents Taipei MRT plus the Circular and Sanying Lines, and "LRT" represents Hong Kong's Light Rail transit system. If in the future, Taipei's LRT were to be added to this project, they would likely be added per line, so it should not cause confusion.
 
 ## Graph Properties
