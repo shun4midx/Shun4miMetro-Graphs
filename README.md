@@ -1,8 +1,8 @@
-# Shun4miMetro-Graphs
+# Shun4mitro-Graphs
 > [!NOTE]
 > I plan to focus on this project more after this semester is over, and this is mainly for fun. However, since I have other things I need to do, this would not be my main priority. I have already made some progress, but am not ready to publish it to a public repo yet!
 
-Code to find specific graph properties of different metro maps Shun cares about. The code should apply to most other metro systems (or graphs) as well. Also known as Shun4miMetro for short.
+Code to find specific graph properties of different metro maps Shun cares about. The code should apply to most other metro systems (or graphs) as well. Also known as Shun4mitro for short.
 
 <details>
   <summary><b>"How useful is this?"</b></summary>
@@ -22,13 +22,13 @@ Code to find specific graph properties of different metro maps Shun cares about.
   <summary><b>Motivation</b></summary>
   <p>
     <br>
-    Shun identifies himself as a 捷運迷 (MRT nerd) as one can see <a href="https://github.com/Taipei-MRT-Scheduler">here</a>, and is mainly only interested in what he considers to be part of the Taipei MRT system (Regular Taipei MRT plus Circular and Sanying Lines from the New Taipei Metro). He is an MRT nerd for many reasons, but one of the main reasons is the aesthetics, connectivity, and "elegance" when considering routing. In other words, it's different graph properties of the metro map, which inspired Shun4miMetro.
+    Shun identifies himself as a 捷運迷 (MRT nerd) as one can see <a href="https://github.com/Taipei-MRT-Scheduler">here</a>, and is mainly only interested in what he considers to be part of the Taipei MRT system (Regular Taipei MRT plus Circular and Sanying Lines from the New Taipei Metro). He is an MRT nerd for many reasons, but one of the main reasons is the aesthetics, connectivity, and "elegance" when considering routing. In other words, it's different graph properties of the metro map, which inspired Shun4mitro.
     <br>
     <br>
     At first, he planned to do this purely on the Taipei MRT. However, given his dislike for Hong Kong's MTR and especially its routing, he wants to also compare these results with Hong Kong's MTR map. He also has some interest in the Light Rail transit (LRT) system in Hong Kong, and does actually like the trains, but the routing is quite... unique, so that would be considered as well.
     <br>
     <br>
-    Above all, Shun4miMetro is an answer to the question: Can graph properties help characterize some intuitive reasons why Shun loves the MRT and dislikes the MTR?
+    Above all, Shun4mitro is an answer to the question: Can graph properties help characterize some intuitive reasons why Shun loves the MRT and dislikes the MTR?
   </p>
 </details>
 <br>
